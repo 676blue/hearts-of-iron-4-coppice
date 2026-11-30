@@ -183,7 +183,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Hearts of Iron IV · Updated 2026-11-29 · Shared under the MIT License*
+*Hearts of Iron IV · Updated 2026-11-30 · Shared under the MIT License*
 
 
-*Last updated: 2026-11-29*
+*Last updated: 2026-11-30*
